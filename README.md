@@ -1,12 +1,12 @@
-# 👋 Olá, eu sou o Mickel Barros
+# Olá, eu sou o Mickel Barros
 
-🚀 **Desenvolvedor Full Stack | Analista de Suporte | Apaixonado por Tecnologia**
+ **Desenvolvedor Full Stack | Analista de Suporte | Apaixonado por Tecnologia**
 
-Sou formado em **Análise e Desenvolvimento de Sistemas**, com mais de **2 anos de experiência como Desenvolvedor Full Stack** e **1 ano e 5 meses como Analista de Suporte Técnico**. Tenho perfil analítico, foco em solução de problemas e gosto de atuar em ambientes desafiadores, especialmente com **sistemas, dados e tecnologia aplicada a negócios**.
+
 
 ---
 
-## 🧠 Sobre mim
+## Sobre mim
 
 * 💻 Experiência sólida em **desenvolvimento web front-end e back-end**
 * 🛠️ Atuação direta com **manutenção, escalabilidade e integração de sistemas**
@@ -44,7 +44,7 @@ Sou formado em **Análise e Desenvolvimento de Sistemas**, com mais de **2 anos 
 
 ## 💼 Experiência Profissional
 
-### 🚀 Desenvolvedor Full Stack — *Tec Dash*
+### Desenvolvedor Full Stack — *Tec Dash*
 
 📅 **03/2023 – 05/2025**
 
@@ -54,7 +54,7 @@ Sou formado em **Análise e Desenvolvimento de Sistemas**, com mais de **2 anos 
 * Atuação com foco em manutenção, performance e escalabilidade
 * Desenvolvimento de chatbot inteligente em Node.js, utilizando IA local via Ollama, integrado à API do WhatsApp e a múltiplas APIs externas, automatizando o atendimento e processos de comunicação de uma empresa de marketing digital, com foco em escalabilidade, performance e experiência do usuário.
 
-### 🧩 Analista de Suporte — *PayBrokers*
+### Analista de Suporte — *PayBrokers*
 
 📅 **09/2023 – 03/2025**
 
@@ -72,19 +72,6 @@ Sou formado em **Análise e Desenvolvimento de Sistemas**, com mais de **2 anos 
 * 🇪🇸 Espanhol — Intermediário
 * 🇩🇪 Alemão — Básico
 * 🇫🇷 Francês — Básico
-
----
-
-## 📌 O que você vai encontrar aqui
-
-✨ Repositórios com:
-
-* Projetos Full Stack
-* APIs e back-end services
-* Interfaces modernas em React, Next e Angular
-* Estudos, testes e experimentos com novas tecnologias
-
-Sinta-se à vontade para explorar, clonar e contribuir 😄
 
 ---
 
